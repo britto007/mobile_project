@@ -1,0 +1,468 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F37595D0BC66AC6E09A82166 /* AppRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 688852CD8E1F463864F73C1F /* AppRoute.swift */; };
+		69AFF5F7DDC354F704A655A2 /* Booking.swift in Sources */ = {isa = PBXBuildFile; fileRef = 530647769AC54BE2B0BAB2A9 /* Booking.swift */; };
+		C66C930FBA85742996EB5754 /* Flight.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CF8CC0530D3BF64E34E5A41 /* Flight.swift */; };
+		B3E293FAADEE99EE9634F00E /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 123BCD9B75466FDD2E3C9F47 /* UserProfile.swift */; };
+		68E7687B30149465610A9ED0 /* flights.json in Resources */ = {isa = PBXBuildFile; fileRef = 3F0A928EE859764C766F96D4 /* flights.json */; };
+		22638F3031C725B991E4AD63 /* FareHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D8B71ED6C138B2DBEE9469F /* FareHelper.swift */; };
+		287809799000920852B410DD /* FlightService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E0CE067595E4A1443C2EA25 /* FlightService.swift */; };
+		D5361FF977A0D1740B0CEE4B /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5C89625562AF8D7188162C4 /* AuthViewModel.swift */; };
+		EB1C59B4C7BF3252E4EC0C76 /* FirestoreManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A437B8039C8CE0E9B7DEE04 /* FirestoreManager.swift */; };
+		AA28985DF017F80D179CB8B8 /* FlightViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B5CFF63779F4F01F4141A96 /* FlightViewModel.swift */; };
+		4862D3A582F036C55210BE52 /* AdminBookingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7B204BF3F47EF4D2E18A92E /* AdminBookingsView.swift */; };
+		ABB4F22CAE43974E2228A118 /* AdminDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F605D70F694C2B30C69FCB7A /* AdminDashboardView.swift */; };
+		D6B5E8C5173577FBF673B832 /* AdminFlightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 562AEAD16AFD3FA5022279B3 /* AdminFlightsView.swift */; };
+		363987F0C3DFC79DB53BD48D /* AdminTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B19DF10750B014CFDDC8EBF /* AdminTabView.swift */; };
+		74DD74E4A0ED0BBA42A1B5D6 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09D858E3A1E778EDD15852F4 /* AuthView.swift */; };
+		49745F6276FEA36ED41D5A03 /* BoardingPassView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66A5AC2E3A390F67DA278E0E /* BoardingPassView.swift */; };
+		F757705AB88797C8D0C7AEA2 /* FlightCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 406409D10676D2FC5BB330EF /* FlightCardView.swift */; };
+		1D05D9324BB7B22BB3E32EBA /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C672D6FF7435A75251EA181D /* ProfileView.swift */; };
+		74F1874F9B6F7DA790B3EC87 /* BookingFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6FFA2EAA90A2EC8576CCE00 /* BookingFormView.swift */; };
+		90623EF2A98BCEA3ADF647C0 /* FlightDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 053FD987F611655367B6F351 /* FlightDetailView.swift */; };
+		512E67C497B6AD308F5A5B53 /* FlightFilterSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCFF019788A2F7E45ECF6766 /* FlightFilterSheet.swift */; };
+		6E8C1107AA793CF158F176EC /* FlightListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B6F7552F86397C2604033CB /* FlightListView.swift */; };
+		91A115165FA5F548CAB97B36 /* MyBookingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD4464B6050E2FBAFA9AC4EA /* MyBookingsView.swift */; };
+		1CD919277C3BCF7EB6D26671 /* UserTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AFF724717680948696D92C2 /* UserTabView.swift */; };
+		6A60A0248E71D9EC89D1AF9A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 97BB4A8430D985DC96B89A0D /* Assets.xcassets */; };
+		A92F0414654DDF7D5EE92717 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32F922DC52D329D4F4061083 /* ContentView.swift */; };
+		A476774CCD2E05A1EC0FCD2A /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = E67F8978C80A7E8DE907F355 /* GoogleService-Info.plist */; };
+		BE91DE8BDC47E187A35390DA /* SkyBookApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AF87D498448E207D6B60492 /* SkyBookApp.swift */; };
+		A10000000000000000000051 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000041 /* FirebaseCore */; };
+		A10000000000000000000052 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000042 /* FirebaseAuth */; };
+		A10000000000000000000053 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000043 /* FirebaseFirestore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000004 /* SkyBook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SkyBook.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		688852CD8E1F463864F73C1F /* AppRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppRoute.swift"; sourceTree = "<group>"; };
+		530647769AC54BE2B0BAB2A9 /* Booking.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Booking.swift"; sourceTree = "<group>"; };
+		1CF8CC0530D3BF64E34E5A41 /* Flight.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Flight.swift"; sourceTree = "<group>"; };
+		123BCD9B75466FDD2E3C9F47 /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UserProfile.swift"; sourceTree = "<group>"; };
+		3F0A928EE859764C766F96D4 /* flights.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "flights.json"; sourceTree = "<group>"; };
+		2D8B71ED6C138B2DBEE9469F /* FareHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FareHelper.swift"; sourceTree = "<group>"; };
+		3E0CE067595E4A1443C2EA25 /* FlightService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FlightService.swift"; sourceTree = "<group>"; };
+		F5C89625562AF8D7188162C4 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthViewModel.swift"; sourceTree = "<group>"; };
+		8A437B8039C8CE0E9B7DEE04 /* FirestoreManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FirestoreManager.swift"; sourceTree = "<group>"; };
+		6B5CFF63779F4F01F4141A96 /* FlightViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FlightViewModel.swift"; sourceTree = "<group>"; };
+		A7B204BF3F47EF4D2E18A92E /* AdminBookingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AdminBookingsView.swift"; sourceTree = "<group>"; };
+		F605D70F694C2B30C69FCB7A /* AdminDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AdminDashboardView.swift"; sourceTree = "<group>"; };
+		562AEAD16AFD3FA5022279B3 /* AdminFlightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AdminFlightsView.swift"; sourceTree = "<group>"; };
+		4B19DF10750B014CFDDC8EBF /* AdminTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AdminTabView.swift"; sourceTree = "<group>"; };
+		09D858E3A1E778EDD15852F4 /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthView.swift"; sourceTree = "<group>"; };
+		66A5AC2E3A390F67DA278E0E /* BoardingPassView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BoardingPassView.swift"; sourceTree = "<group>"; };
+		406409D10676D2FC5BB330EF /* FlightCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FlightCardView.swift"; sourceTree = "<group>"; };
+		C672D6FF7435A75251EA181D /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProfileView.swift"; sourceTree = "<group>"; };
+		E6FFA2EAA90A2EC8576CCE00 /* BookingFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BookingFormView.swift"; sourceTree = "<group>"; };
+		053FD987F611655367B6F351 /* FlightDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FlightDetailView.swift"; sourceTree = "<group>"; };
+		DCFF019788A2F7E45ECF6766 /* FlightFilterSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FlightFilterSheet.swift"; sourceTree = "<group>"; };
+		3B6F7552F86397C2604033CB /* FlightListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FlightListView.swift"; sourceTree = "<group>"; };
+		DD4464B6050E2FBAFA9AC4EA /* MyBookingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MyBookingsView.swift"; sourceTree = "<group>"; };
+		8AFF724717680948696D92C2 /* UserTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UserTabView.swift"; sourceTree = "<group>"; };
+		97BB4A8430D985DC96B89A0D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		32F922DC52D329D4F4061083 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView.swift"; sourceTree = "<group>"; };
+		E67F8978C80A7E8DE907F355 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		9AF87D498448E207D6B60492 /* SkyBookApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SkyBookApp.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000012 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000051 /* FirebaseCore in Frameworks */,
+				A10000000000000000000052 /* FirebaseAuth in Frameworks */,
+				A10000000000000000000053 /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				274B8E86F3D05C01D04D0C2F /* SkyBook */,
+				A10000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000004 /* SkyBook.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AB0EC0C324E9DDA04FB8B6B2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				688852CD8E1F463864F73C1F /* AppRoute.swift */,
+				530647769AC54BE2B0BAB2A9 /* Booking.swift */,
+				1CF8CC0530D3BF64E34E5A41 /* Flight.swift */,
+				123BCD9B75466FDD2E3C9F47 /* UserProfile.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		9F366609F201D8C219C4FB32 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3F0A928EE859764C766F96D4 /* flights.json */,
+			);
+			path = "Resources";
+			sourceTree = "<group>";
+		};
+		475BBD3C3B8617A5FEA61B0F /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2D8B71ED6C138B2DBEE9469F /* FareHelper.swift */,
+				3E0CE067595E4A1443C2EA25 /* FlightService.swift */,
+			);
+			path = "Services";
+			sourceTree = "<group>";
+		};
+		91C5EA56FA10E16DDDBADA65 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				F5C89625562AF8D7188162C4 /* AuthViewModel.swift */,
+				8A437B8039C8CE0E9B7DEE04 /* FirestoreManager.swift */,
+				6B5CFF63779F4F01F4141A96 /* FlightViewModel.swift */,
+			);
+			path = "ViewModels";
+			sourceTree = "<group>";
+		};
+		DD4337A753AAE244740D3B2E /* Admin */ = {
+			isa = PBXGroup;
+			children = (
+				A7B204BF3F47EF4D2E18A92E /* AdminBookingsView.swift */,
+				F605D70F694C2B30C69FCB7A /* AdminDashboardView.swift */,
+				562AEAD16AFD3FA5022279B3 /* AdminFlightsView.swift */,
+				4B19DF10750B014CFDDC8EBF /* AdminTabView.swift */,
+			);
+			path = "Admin";
+			sourceTree = "<group>";
+		};
+		9A69C2B7DCEDEC7288968F6C /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				09D858E3A1E778EDD15852F4 /* AuthView.swift */,
+			);
+			path = "Auth";
+			sourceTree = "<group>";
+		};
+		E97EE6848E3ADD25AB390880 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				66A5AC2E3A390F67DA278E0E /* BoardingPassView.swift */,
+				406409D10676D2FC5BB330EF /* FlightCardView.swift */,
+				C672D6FF7435A75251EA181D /* ProfileView.swift */,
+			);
+			path = "Shared";
+			sourceTree = "<group>";
+		};
+		1EE752F90511A17C872DFA21 /* User */ = {
+			isa = PBXGroup;
+			children = (
+				E6FFA2EAA90A2EC8576CCE00 /* BookingFormView.swift */,
+				053FD987F611655367B6F351 /* FlightDetailView.swift */,
+				DCFF019788A2F7E45ECF6766 /* FlightFilterSheet.swift */,
+				3B6F7552F86397C2604033CB /* FlightListView.swift */,
+				DD4464B6050E2FBAFA9AC4EA /* MyBookingsView.swift */,
+				8AFF724717680948696D92C2 /* UserTabView.swift */,
+			);
+			path = "User";
+			sourceTree = "<group>";
+		};
+		D2795DBD270BFCDF65AB6824 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				DD4337A753AAE244740D3B2E /* Admin */,
+				9A69C2B7DCEDEC7288968F6C /* Auth */,
+				E97EE6848E3ADD25AB390880 /* Shared */,
+				1EE752F90511A17C872DFA21 /* User */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		274B8E86F3D05C01D04D0C2F /* SkyBook */ = {
+			isa = PBXGroup;
+			children = (
+				AB0EC0C324E9DDA04FB8B6B2 /* Models */,
+				9F366609F201D8C219C4FB32 /* Resources */,
+				475BBD3C3B8617A5FEA61B0F /* Services */,
+				91C5EA56FA10E16DDDBADA65 /* ViewModels */,
+				D2795DBD270BFCDF65AB6824 /* Views */,
+				97BB4A8430D985DC96B89A0D /* Assets.xcassets */,
+				32F922DC52D329D4F4061083 /* ContentView.swift */,
+				E67F8978C80A7E8DE907F355 /* GoogleService-Info.plist */,
+				9AF87D498448E207D6B60492 /* SkyBookApp.swift */,
+			);
+			path = "SkyBook";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000010 /* SkyBook */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000030 /* Build configuration list for PBXNativeTarget "SkyBook" */;
+			buildPhases = (
+				A10000000000000000000011 /* Sources */,
+				A10000000000000000000012 /* Frameworks */,
+				A10000000000000000000013 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SkyBook;
+			packageProductDependencies = (
+				A10000000000000000000041 /* FirebaseCore */,
+				A10000000000000000000042 /* FirebaseAuth */,
+				A10000000000000000000043 /* FirebaseFirestore */,
+			);
+			productName = SkyBook;
+			productReference = A10000000000000000000004 /* SkyBook.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A10000000000000000000010 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A10000000000000000000020 /* Build configuration list for PBXProject "SkyBook" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A10000000000000000000002;
+			packageReferences = (
+				A10000000000000000000040 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = A10000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000010 /* SkyBook */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000000000000000000013 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				68E7687B30149465610A9ED0 /* flights.json in Resources */,
+				6A60A0248E71D9EC89D1AF9A /* Assets.xcassets in Resources */,
+				A476774CCD2E05A1EC0FCD2A /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000000000000000000011 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F37595D0BC66AC6E09A82166 /* AppRoute.swift in Sources */,
+				69AFF5F7DDC354F704A655A2 /* Booking.swift in Sources */,
+				C66C930FBA85742996EB5754 /* Flight.swift in Sources */,
+				B3E293FAADEE99EE9634F00E /* UserProfile.swift in Sources */,
+				22638F3031C725B991E4AD63 /* FareHelper.swift in Sources */,
+				287809799000920852B410DD /* FlightService.swift in Sources */,
+				D5361FF977A0D1740B0CEE4B /* AuthViewModel.swift in Sources */,
+				EB1C59B4C7BF3252E4EC0C76 /* FirestoreManager.swift in Sources */,
+				AA28985DF017F80D179CB8B8 /* FlightViewModel.swift in Sources */,
+				4862D3A582F036C55210BE52 /* AdminBookingsView.swift in Sources */,
+				ABB4F22CAE43974E2228A118 /* AdminDashboardView.swift in Sources */,
+				D6B5E8C5173577FBF673B832 /* AdminFlightsView.swift in Sources */,
+				363987F0C3DFC79DB53BD48D /* AdminTabView.swift in Sources */,
+				74DD74E4A0ED0BBA42A1B5D6 /* AuthView.swift in Sources */,
+				49745F6276FEA36ED41D5A03 /* BoardingPassView.swift in Sources */,
+				F757705AB88797C8D0C7AEA2 /* FlightCardView.swift in Sources */,
+				1D05D9324BB7B22BB3E32EBA /* ProfileView.swift in Sources */,
+				74F1874F9B6F7DA790B3EC87 /* BookingFormView.swift in Sources */,
+				90623EF2A98BCEA3ADF647C0 /* FlightDetailView.swift in Sources */,
+				512E67C497B6AD308F5A5B53 /* FlightFilterSheet.swift in Sources */,
+				6E8C1107AA793CF158F176EC /* FlightListView.swift in Sources */,
+				91A115165FA5F548CAB97B36 /* MyBookingsView.swift in Sources */,
+				1CD919277C3BCF7EB6D26671 /* UserTabView.swift in Sources */,
+				A92F0414654DDF7D5EE92717 /* ContentView.swift in Sources */,
+				BE91DE8BDC47E187A35390DA /* SkyBookApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A10000000000000000000021 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A10000000000000000000022 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A10000000000000000000031 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = SkyBook;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cse3218.SkyBook;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A10000000000000000000032 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = SkyBook;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cse3218.SkyBook;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000020 /* Build configuration list for PBXProject "SkyBook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000021 /* Debug */,
+				A10000000000000000000022 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000030 /* Build configuration list for PBXNativeTarget "SkyBook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000031 /* Debug */,
+				A10000000000000000000032 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A10000000000000000000040 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A10000000000000000000041 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A10000000000000000000040 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		A10000000000000000000042 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A10000000000000000000040 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		A10000000000000000000043 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A10000000000000000000040 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = A10000000000000000000001 /* Project object */;
+}

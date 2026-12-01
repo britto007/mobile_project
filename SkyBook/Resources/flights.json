@@ -1,0 +1,286 @@
+{
+  "catalog_version": "1.0",
+  "last_updated": "2026-12-01T10:00:00Z",
+  "flights": [
+    {
+      "id": "FL-101",
+      "flight_number": "BG-347",
+      "airline": {
+        "code": "BG",
+        "name": "Biman Bangladesh",
+        "logo_symbol": "airplane.circle.fill"
+      },
+      "origin": {
+        "code": "DAC",
+        "city": "Dhaka",
+        "country": "Bangladesh",
+        "terminal": "T2"
+      },
+      "destination": {
+        "code": "DXB",
+        "city": "Dubai",
+        "country": "UAE",
+        "terminal": "T1"
+      },
+      "departure_time": "2026-12-15T08:30:00Z",
+      "arrival_time": "2026-12-15T13:45:00Z",
+      "duration_minutes": 315,
+      "base_price": 420.0,
+      "seats_available": 18,
+      "stops": 0,
+      "status": "On Time"
+    },
+    {
+      "id": "FL-102",
+      "flight_number": "BS-141",
+      "airline": {
+        "code": "BS",
+        "name": "US-Bangla Airlines",
+        "logo_symbol": "airplane.departure"
+      },
+      "origin": {
+        "code": "DAC",
+        "city": "Dhaka",
+        "country": "Bangladesh",
+        "terminal": "Domestic"
+      },
+      "destination": {
+        "code": "CXB",
+        "city": "Cox's Bazar",
+        "country": "Bangladesh",
+        "terminal": "T1"
+      },
+      "departure_time": "2026-12-15T09:15:00Z",
+      "arrival_time": "2026-12-15T10:20:00Z",
+      "duration_minutes": 65,
+      "base_price": 75.0,
+      "seats_available": 24,
+      "stops": 0,
+      "status": "On Time"
+    },
+    {
+      "id": "FL-103",
+      "flight_number": "SQ-447",
+      "airline": {
+        "code": "SQ",
+        "name": "Singapore Airlines",
+        "logo_symbol": "paperplane.circle.fill"
+      },
+      "origin": {
+        "code": "DAC",
+        "city": "Dhaka",
+        "country": "Bangladesh",
+        "terminal": "T2"
+      },
+      "destination": {
+        "code": "SIN",
+        "city": "Singapore",
+        "country": "Singapore",
+        "terminal": "T3"
+      },
+      "departure_time": "2026-12-16T17:55:00Z",
+      "arrival_time": "2026-12-16T22:15:00Z",
+      "duration_minutes": 260,
+      "base_price": 390.0,
+      "seats_available": 12,
+      "stops": 0,
+      "status": "On Time"
+    },
+    {
+      "id": "FL-104",
+      "flight_number": "EK-583",
+      "airline": {
+        "code": "EK",
+        "name": "Emirates",
+        "logo_symbol": "globe.europe.africa.fill"
+      },
+      "origin": {
+        "code": "DAC",
+        "city": "Dhaka",
+        "country": "Bangladesh",
+        "terminal": "T2"
+      },
+      "destination": {
+        "code": "LHR",
+        "city": "London",
+        "country": "UK",
+        "terminal": "T3"
+      },
+      "departure_time": "2026-12-17T04:15:00Z",
+      "arrival_time": "2026-12-17T16:45:00Z",
+      "duration_minutes": 750,
+      "base_price": 860.0,
+      "seats_available": 9,
+      "stops": 1,
+      "status": "On Time"
+    },
+    {
+      "id": "FL-105",
+      "flight_number": "VQ-921",
+      "airline": {
+        "code": "VQ",
+        "name": "NovoAir",
+        "logo_symbol": "airplane"
+      },
+      "origin": {
+        "code": "DAC",
+        "city": "Dhaka",
+        "country": "Bangladesh",
+        "terminal": "Domestic"
+      },
+      "destination": {
+        "code": "CGP",
+        "city": "Chattogram",
+        "country": "Bangladesh",
+        "terminal": "T1"
+      },
+      "departure_time": "2026-12-15T11:00:00Z",
+      "arrival_time": "2026-12-15T11:50:00Z",
+      "duration_minutes": 50,
+      "base_price": 62.0,
+      "seats_available": 30,
+      "stops": 0,
+      "status": "On Time"
+    },
+    {
+      "id": "FL-106",
+      "flight_number": "QR-641",
+      "airline": {
+        "code": "QR",
+        "name": "Qatar Airways",
+        "logo_symbol": "sparkles"
+      },
+      "origin": {
+        "code": "DAC",
+        "city": "Dhaka",
+        "country": "Bangladesh",
+        "terminal": "T2"
+      },
+      "destination": {
+        "code": "DOH",
+        "city": "Doha",
+        "country": "Qatar",
+        "terminal": "HIA"
+      },
+      "departure_time": "2026-12-18T13:10:00Z",
+      "arrival_time": "2026-12-18T18:50:00Z",
+      "duration_minutes": 340,
+      "base_price": 465.0,
+      "seats_available": 15,
+      "stops": 0,
+      "status": "On Time"
+    },
+    {
+      "id": "FL-107",
+      "flight_number": "MH-197",
+      "airline": {
+        "code": "MH",
+        "name": "Malaysia Airlines",
+        "logo_symbol": "airplane.circle"
+      },
+      "origin": {
+        "code": "DAC",
+        "city": "Dhaka",
+        "country": "Bangladesh",
+        "terminal": "T2"
+      },
+      "destination": {
+        "code": "KUL",
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "terminal": "KLIA1"
+      },
+      "departure_time": "2026-12-19T06:40:00Z",
+      "arrival_time": "2026-12-19T10:35:00Z",
+      "duration_minutes": 235,
+      "base_price": 310.0,
+      "seats_available": 21,
+      "stops": 0,
+      "status": "On Time"
+    },
+    {
+      "id": "FL-108",
+      "flight_number": "BS-531",
+      "airline": {
+        "code": "BS",
+        "name": "US-Bangla Airlines",
+        "logo_symbol": "airplane.departure"
+      },
+      "origin": {
+        "code": "DAC",
+        "city": "Dhaka",
+        "country": "Bangladesh",
+        "terminal": "Domestic"
+      },
+      "destination": {
+        "code": "ZYL",
+        "city": "Sylhet",
+        "country": "Bangladesh",
+        "terminal": "T1"
+      },
+      "departure_time": "2026-12-16T07:30:00Z",
+      "arrival_time": "2026-12-16T08:15:00Z",
+      "duration_minutes": 45,
+      "base_price": 58.0,
+      "seats_available": 26,
+      "stops": 0,
+      "status": "On Time"
+    },
+    {
+      "id": "FL-109",
+      "flight_number": "TK-713",
+      "airline": {
+        "code": "TK",
+        "name": "Turkish Airlines",
+        "logo_symbol": "globe"
+      },
+      "origin": {
+        "code": "DAC",
+        "city": "Dhaka",
+        "country": "Bangladesh",
+        "terminal": "T2"
+      },
+      "destination": {
+        "code": "IST",
+        "city": "Istanbul",
+        "country": "Turkey",
+        "terminal": "IST"
+      },
+      "departure_time": "2026-12-20T01:05:00Z",
+      "arrival_time": "2026-12-20T09:50:00Z",
+      "duration_minutes": 525,
+      "base_price": 680.0,
+      "seats_available": 11,
+      "stops": 0,
+      "status": "Delayed"
+    },
+    {
+      "id": "FL-110",
+      "flight_number": "EK-001",
+      "airline": {
+        "code": "EK",
+        "name": "Emirates",
+        "logo_symbol": "globe.europe.africa.fill"
+      },
+      "origin": {
+        "code": "DXB",
+        "city": "Dubai",
+        "country": "UAE",
+        "terminal": "T3"
+      },
+      "destination": {
+        "code": "LHR",
+        "city": "London",
+        "country": "UK",
+        "terminal": "T3"
+      },
+      "departure_time": "2026-12-21T07:45:00Z",
+      "arrival_time": "2026-12-21T15:15:00Z",
+      "duration_minutes": 450,
+      "base_price": 740.0,
+      "seats_available": 14,
+      "stops": 0,
+      "status": "On Time"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+develop a mini mobile application using SwiftUI. Since this is a mini project, it should include a few basic features. You must include all the topics covered in the lab in your project, including Firebase integration, JSON parsing and other concepts discussed throughout the course.
