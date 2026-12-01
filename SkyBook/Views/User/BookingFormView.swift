@@ -225,44 +225,47 @@ struct SeatPickerView: View {
 
             // Cabin Rows 1...6 (Lab 1: Closed Range Operator)
             ForEach(1...6, id: \.self) { row in
-                HStack(spacing: 10) {
-                    ForEach(columns, id: \.self) { col in
-                        let seatCode = "\(row)\(col)"
-                        let isTaken = occupiedSeats.contains(seatCode)
-                        let isSelected = (selectedSeat == seatCode)
-
-                        if col == "C" {
-                            Text("\(row)")
-                                .font(.caption2)
-                                .foregroundStyle(.secondary)
-                                .frame(width: 20)
-                        }
-
-                        Button {
-                            if !isTaken {
-                                selectedSeat = seatCode
-                            }
-                        } label: {
-                            Text(seatCode)
-                                .font(.caption)
-                                .fontWeight(.semibold)
-                                .frame(maxWidth: .infinity)
-                                .padding(.vertical, 8)
-                                .background(
-                                    isTaken ? Color.gray.opacity(0.3) :
-                                        (isSelected ? Color.blue : Color.blue.opacity(0.12))
-                                )
-                                .foregroundStyle(
-                                    isTaken ? .secondary : (isSelected ? .white : .blue)
-                                )
-                                .cornerRadius(8)
-                        }
-                        .buttonStyle(.plain)
-                        .disabled(isTaken)
-                    }
-                }
+                seatRow(row: row)
             }
         }
+    }
+
+    private func seatRow(row: Int) -> some View {
+        HStack(spacing: 10) {
+            ForEach(columns, id: \.self) { col in
+                if col == "C" {
+                    Text("\(row)")
+                        .font(.caption2)
+                        .foregroundStyle(.secondary)
+                        .frame(width: 20)
+                }
+                seatButton(seatCode: "\(row)\(col)")
+            }
+        }
+    }
+
+    private func seatButton(seatCode: String) -> some View {
+        let isTaken = occupiedSeats.contains(seatCode)
+        let isSelected = (selectedSeat == seatCode)
+        let bgColor: Color = isTaken ? Color.gray.opacity(0.3) : (isSelected ? Color.blue : Color.blue.opacity(0.12))
+        let fgColor: Color = isTaken ? Color.secondary : (isSelected ? Color.white : Color.blue)
+
+        return Button {
+            if !isTaken {
+                selectedSeat = seatCode
+            }
+        } label: {
+            Text(seatCode)
+                .font(.caption)
+                .fontWeight(.semibold)
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 8)
+                .background(bgColor)
+                .foregroundStyle(fgColor)
+                .cornerRadius(8)
+        }
+        .buttonStyle(.plain)
+        .disabled(isTaken)
     }
 
     private func legendDot(color: Color, label: String) -> some View {
