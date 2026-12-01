@@ -29,3 +29,6 @@ xcuserdata/
 .swiftpm/
 Packages/
 Package.resolved
+
+# Local Demo Media
+demo_media/

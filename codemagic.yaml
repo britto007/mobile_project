@@ -25,7 +25,8 @@ workflows:
             -sdk iphonesimulator \
             -configuration Debug \
             -derivedDataPath build \
-            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="-" \
+            CODE_SIGNING_REQUIRED=NO \
             build | tee /tmp/xcodebuild_logs/xcodebuild.log
       - name: Keep interactive VNC/SSH session alive (up to 60 min total)
         script: |
@@ -69,7 +70,8 @@ workflows:
             -sdk iphonesimulator \
             -configuration Debug \
             -derivedDataPath build \
-            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="-" \
+            CODE_SIGNING_REQUIRED=NO \
             build | tee /tmp/xcodebuild_logs/xcodebuild.log
       - name: Keep interactive VNC/SSH session alive (up to 60 min total)
         script: |
@@ -112,7 +114,8 @@ workflows:
             -sdk iphonesimulator \
             -configuration Debug \
             -derivedDataPath build \
-            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="-" \
+            CODE_SIGNING_REQUIRED=NO \
             build | tee /tmp/xcodebuild_logs/xcodebuild.log
     artifacts:
       - build/Build/Products/Debug-iphonesimulator/*.app
