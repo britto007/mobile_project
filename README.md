@@ -62,14 +62,14 @@ This repository is structured in Codemagic's native iOS root layout (`codemagic.
 ## 2-Minute Lab Demo Script
 
 1. **Passenger Sign Up & JSON Parsing**:
-   - Switch to **Sign Up**, select **Passenger**, enter name/email/password, and create account (saved to Firebase Auth + Firestore `users/{uid}`).
+   - Switch to **Sign Up**, enter name/email/password, and create a Passenger account (saved to Firebase Auth + Firestore `users/{uid}`).
    - Show the 10 flights loaded from `flights.json`, search `"Dubai"`, and open the **Filter Sheet** (`@Binding`).
 2. **NavigationStack & Booking (Firestore CREATE)**:
    - Tap a flight → change Cabin Class → tap **Select Seat & Book** → pick seat `3A` on the Seat Map → enter promo code `SKY10` → tap **Confirm & Save Booking** → show the generated **Boarding Pass** and verify the new document in Firebase Console under `bookings`.
 3. **Passenger Edit & Cancel (Firestore UPDATE & DELETE)**:
    - Open **My Trips**, swipe left → **Edit** to change seat or cabin class (watch Firestore update live).
 4. **Admin Login & Management**:
-   - Open **Profile → Sign Out**, then **Sign Up** as **Admin** (or sign in with an Admin account).
+   - Open **Profile → Sign Out**, switch to the **Admin** tab, and sign in with the fixed Admin credentials (`username: admin`, `password: admin123`).
    - Show **Dashboard KPIs**, open **Flights** to add a new flight or change a flight's status to `Delayed`, and open **Bookings** to swipe right and **Check In** the passenger's booking!
 
 ---
